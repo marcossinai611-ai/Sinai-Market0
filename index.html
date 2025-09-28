@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja Tech Mozambique</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Fonte e reset básico */
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Inter', sans-serif; }
+        body { background-color:#f8f8f8; color:#333; }
+
+        /* Header */
+        header { background-color:#fff; padding:20px 0; box-shadow:0 2px 5px rgba(0,0,0,0.1); position:sticky; top:0; z-index:100; }
+        header .container { max-width:1200px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; padding:0 20px; }
+        header h1 { font-size:1.8rem; color:#111; }
+        header nav a { margin-left:20px; text-decoration:none; color:#111; font-weight:600; transition:color 0.3s; }
+        header nav a:hover { color:#007BFF; }
+
+        /* Produtos */
+        .produtos .container { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:20px; max-width:1200px; margin:40px auto; padding:0 20px; }
+        .produto-card { background-color:#fff; border-radius:10px; overflow:hidden; box-shadow:0 4px 10px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s; display:flex; flex-direction:column; align-items:center; text-align:center; padding-bottom:20px; }
+        .produto-card:hover { transform:translateY(-5px); box-shadow:0 8px 15px rgba(0,0,0,0.15); }
+        .produto-card img { width:100%; height:auto; border-bottom:1px solid #eee; }
+        .produto-card h2 { margin:15px 0 5px; font-size:1.2rem; }
+        .produto-card p { font-size:0.9rem; color:#555; margin-bottom:10px; }
+        .produto-card .preco { font-weight:600; color:#111; margin-bottom:15px; }
+        .botoes a { display:inline-block; text-decoration:none; color:#fff; padding:10px 15px; margin:5px; border-radius:5px; font-weight:600; transition:background-color 0.3s; }
+        .botoes a.whatsapp { background-color:#25D366; }
+        .botoes a.whatsapp:hover { background-color:#1ebe5d; }
+        .botoes a.emola { background-color:#007BFF; }
+        .botoes a.emola:hover { background-color:#0056b3; }
+
+        /* Footer */
+        footer { background-color:#fff; padding:20px 0; margin-top:40px; text-align:center; color:#555; border-top:1px solid #eee; }
+        footer a { color:#007BFF; text-decoration:none; }
+        footer a:hover { text-decoration:underline; }
+
+        /* Responsivo */
+        @media (max-width:768px) { header .container { flex-direction:column; gap:10px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Loja Tech Mozambique</h1>
+            <nav>
+                <a href="#produtos">Produtos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="produtos" class="produtos">
+        <div class="container">
+            <div class="produto-card">
+                <img src="https://via.placeholder.com/300x300?text=AirPods" alt="AirPods">
+                <h2>AirPods</h2>
+                <p>Fones de ouvido sem fio com qualidade premium.</p>
+                <p class="preco">1.500 MZN</p>
+                <div class="botoes">
+                    <a href="https://wa.me/258870866818?text=Quero+comprar+AirPods" target="_blank" class="whatsapp">Comprar via WhatsApp</a>
+                    <a href="#" class="emola">Pagar via Emola</a>
+                </div>
+            </div>
+            <div class="produto-card">
+                <img src="https://via.placeholder.com/300x300?text=AirPods+Max" alt="AirPods Max">
+                <h2>AirPods Max</h2>
+                <p>Fones de ouvido premium com cancelamento de ruído.</p>
+                <p class="preco">2.000 MZN</p>
+                <div class="botoes">
+                    <a href="https://wa.me/258870866818?text=Quero+comprar+AirPods+Max" target="_blank" class="whatsapp">Comprar via WhatsApp</a>
+                    <a href="#" class="emola">Pagar via Emola</a>
+                </div>
+            </div>
+            <div class="produto-card">
+                <img src="https://via.placeholder.com/300x300?text=Carregador+iPhone" alt="Carregador iPhone">
+                <h2>Carregador iPhone</h2>
+                <p>Carregador rápido e compatível com todos os iPhones.</p>
+                <p class="preco">1.800 MZN</p>
+                <div class="botoes">
+                    <a href="https://wa.me/258870866818?text=Quero+comprar+Carregador+iPhone" target="_blank" class="whatsapp">Comprar via WhatsApp</a>
+                    <a href="#" class="emola">Pagar via Emola</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="container">
+            <p>Contato e Suporte: <a href="https://wa.me/258870866818" target="_blank">WhatsApp: 870866818</a></p>
+            <p>&copy; 2025 Loja Tech Mozambique. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
